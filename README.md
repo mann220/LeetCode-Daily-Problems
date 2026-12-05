@@ -11,6 +11,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 | [0041-first-missing-positive](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0041-first-missing-positive) |
 | [0045-jump-game-ii](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0045-jump-game-ii) |
 | [0057-insert-interval](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0057-insert-interval) |
+| [0075-sort-colors](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0075-sort-colors) |
 | [0079-word-search](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0085-maximal-rectangle) |
 | [0119-pascals-triangle-ii](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0119-pascals-triangle-ii) |
@@ -284,6 +285,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0075-sort-colors) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0502-ipo](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0502-ipo) |
 | [0522-longest-uncommon-subsequence-ii](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0522-longest-uncommon-subsequence-ii) |
@@ -496,6 +498,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 ## Two Pointers
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0283-move-zeroes) |
 | [0522-longest-uncommon-subsequence-ii](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0522-longest-uncommon-subsequence-ii) |
@@ -1170,4 +1173,12 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/1352-product-of-the-last-k-numbers) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
