@@ -18,6 +18,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 | [0137-single-number-ii](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0139-word-break) |
 | [0189-rotate-array](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0283-move-zeroes) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -496,6 +497,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0283-move-zeroes) |
 | [0522-longest-uncommon-subsequence-ii](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0522-longest-uncommon-subsequence-ii) |
 | [0567-permutation-in-string](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0567-permutation-in-string) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0581-shortest-unsorted-continuous-subarray) |
