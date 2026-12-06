@@ -528,6 +528,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0033-search-in-rotated-sorted-array) |
+| [0069-sqrtx](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0069-sqrtx) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0493-reverse-pairs](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0493-reverse-pairs) |
 | [0611-valid-triangle-number](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0611-valid-triangle-number) |
@@ -655,6 +656,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 | ------- |
 | [0043-multiply-strings](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0043-multiply-strings) |
 | [0060-permutation-sequence](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0060-permutation-sequence) |
+| [0069-sqrtx](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0189-rotate-array) |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0375-guess-number-higher-or-lower-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -1203,4 +1205,8 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0229-majority-element-ii) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
