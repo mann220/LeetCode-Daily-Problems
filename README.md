@@ -20,6 +20,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 | [0134-gas-station](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0134-gas-station) |
 | [0137-single-number-ii](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0139-word-break) |
+| [0162-find-peak-element](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0189-rotate-array) |
 | [0229-majority-element-ii](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0229-majority-element-ii) |
 | [0283-move-zeroes](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0283-move-zeroes) |
@@ -530,6 +531,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0033-search-in-rotated-sorted-array) |
 | [0069-sqrtx](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0069-sqrtx) |
+| [0162-find-peak-element](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0162-find-peak-element) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0493-reverse-pairs](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0493-reverse-pairs) |
 | [0611-valid-triangle-number](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0611-valid-triangle-number) |
