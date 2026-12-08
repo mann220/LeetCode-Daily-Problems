@@ -9,6 +9,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0004-median-of-two-sorted-arrays) |
 | [0033-search-in-rotated-sorted-array](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0033-search-in-rotated-sorted-array) |
+| [0037-sudoku-solver](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0040-combination-sum-ii) |
 | [0041-first-missing-positive](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0041-first-missing-positive) |
@@ -182,6 +183,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0037-sudoku-solver](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0041-first-missing-positive) |
 | [0076-minimum-window-substring](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0076-minimum-window-substring) |
 | [0128-longest-consecutive-sequence](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0128-longest-consecutive-sequence) |
@@ -808,6 +810,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0037-sudoku-solver) |
 | [0079-word-search](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0085-maximal-rectangle) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0329-longest-increasing-path-in-a-matrix) |
@@ -866,6 +869,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0022-generate-parentheses) |
+| [0037-sudoku-solver](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0051-n-queens) |
@@ -1248,5 +1252,10 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 ## Algorithm X
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0051-n-queens) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
