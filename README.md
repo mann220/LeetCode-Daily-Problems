@@ -666,6 +666,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0043-multiply-strings) |
+| [0050-powx-n](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0060-permutation-sequence) |
 | [0069-sqrtx](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0189-rotate-array) |
@@ -916,6 +917,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0010-regular-expression-matching) |
+| [0050-powx-n](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0060-permutation-sequence) |
 | [0486-predict-the-winner](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0486-predict-the-winner) |
 | [0779-k-th-symbol-in-grammar](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0779-k-th-symbol-in-grammar) |
