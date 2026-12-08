@@ -1,38 +1,22 @@
 class Solution {
 public:
     vector<vector<string>> ans;
-    bool isSafe(int i,int j,vector<string> board,int n){
-        int row=i;
-        int col=j;
-        while(row>=0){
-            if(board[row][j]=='Q') return false;
-            row--;
-        }
-        row=i;
-        while(row>=0 && col>=0){
-            if(board[row][col]=='Q') return false;
-            row--;
-            col--;
-        }
-        row=i;
-        col=j;
-        while(row>=0 && col<n){
-            if(board[row][col]=='Q') return false;
-            row--;
-            col++;
-        }
-        return true;
-    }
-    void f(int i,vector<string> board,int n){
+    void f(int i,vector<string> board,int n,vector<int> upper,vector<int> lftdia,vector<int> rgtdia){
         if(i==n){
             ans.push_back(board);
             return;
         }
         for(int j=0;j<n;j++){
-            if(isSafe(i,j,board,n)){
+            if(upper[j]==0 && rgtdia[i+j]==0 && lftdia[n-1+i-j]==0){
                 board[i][j]='Q';
-                f(i+1,board,n);
+                upper[j]=1;
+                rgtdia[i+j]=1;
+                lftdia[n-1+i-j]=1;
+                f(i+1,board,n,upper,lftdia,rgtdia);
                 board[i][j]='.';
+                upper[j]=0;
+                rgtdia[i+j]=0;
+                lftdia[n-1+i-j]=0;
             }
         }
         return;
@@ -41,7 +25,8 @@ public:
         vector<string> board;
         string s(n,'.');
         for(int i=0;i<n;i++) board.push_back(s);
-        f(0,board,n);
+        vector<int> upper(n,0),lftdia(2*n-1,0),rgtdia(2*n-1,0);
+        f(0,board,n,upper,lftdia,rgtdia);
         return ans;
     }
 };
