@@ -6,7 +6,7 @@ public:
             ans.push_back(val);
             return;
         }
-        if(i>=candidates.size() || candidates[i]>target) return;
+        if(i>=candidates.size() || target<0) return;
         val.push_back(candidates[i]);
         f(i+1,candidates,val,target-candidates[i]);
         val.pop_back();
