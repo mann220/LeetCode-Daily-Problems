@@ -341,6 +341,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0010-regular-expression-matching) |
 | [0020-valid-parentheses](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0022-generate-parentheses) |
@@ -511,6 +512,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0005-longest-palindromic-substring) |
 | [0075-sort-colors](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0283-move-zeroes) |
@@ -565,6 +567,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0032-longest-valid-parentheses) |
@@ -1219,4 +1222,8 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0069-sqrtx) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
