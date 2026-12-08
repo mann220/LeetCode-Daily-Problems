@@ -13,6 +13,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 | [0040-combination-sum-ii](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0040-combination-sum-ii) |
 | [0041-first-missing-positive](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0041-first-missing-positive) |
 | [0045-jump-game-ii](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0045-jump-game-ii) |
+| [0051-n-queens](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0053-maximum-subarray) |
 | [0057-insert-interval](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0057-insert-interval) |
 | [0075-sort-colors](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0075-sort-colors) |
@@ -867,6 +868,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 | [0022-generate-parentheses](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0040-combination-sum-ii) |
+| [0051-n-queens](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0051-n-queens) |
 | [0077-combinations](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0079-word-search) |
@@ -1243,4 +1245,8 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0005-longest-palindromic-substring) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
