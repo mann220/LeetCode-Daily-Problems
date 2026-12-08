@@ -1,19 +1,19 @@
 class Solution {
 public:
     vector<string> ans;
-    void f(int opn,int clo,string inp){
-        if(clo<opn || opn<0 || clo<0) return;
-        if(opn==0 && clo==0){
-            ans.push_back(inp);
+    void f(int op,int cl,string s){
+        if(cl<op || op<0 || cl<0) return;
+        if(op==0 && cl==0){
+            ans.push_back(s);
             return;
         }
-        // we have to option
-        f(opn-1,clo,inp+"(");
-        f(opn,clo-1,inp+")");
+        f(op-1,cl,s+"(");
+        f(op,cl-1,s+")");
+        return;
     }
     vector<string> generateParenthesis(int n) {
-        string inp="(";
-        f(n-1,n,inp);
+        string s="(";
+        f(n-1,n,s);
         return ans;
-    }  
+    }
 };
