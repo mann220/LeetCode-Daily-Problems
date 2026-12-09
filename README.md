@@ -523,6 +523,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0005-longest-palindromic-substring) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0075-sort-colors](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0283-move-zeroes) |
@@ -1184,6 +1185,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0002-add-two-numbers) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0092-reverse-linked-list-ii](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0092-reverse-linked-list-ii) |
 | [0206-reverse-linked-list](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0237-delete-node-in-a-linked-list) |
