@@ -538,6 +538,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2014-longest-subsequence-repeated-k-times](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/2014-longest-subsequence-repeated-k-times) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3218-minimum-cost-for-cutting-cake-i](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/3218-minimum-cost-for-cutting-cake-i) |
@@ -1191,6 +1192,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 | [0206-reverse-linked-list](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0237-delete-node-in-a-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0876-middle-of-the-linked-list) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Cartesian Tree
 |  |
 | ------- |
