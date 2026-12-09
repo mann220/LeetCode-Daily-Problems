@@ -677,6 +677,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0002-add-two-numbers) |
 | [0043-multiply-strings](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0043-multiply-strings) |
 | [0050-powx-n](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0060-permutation-sequence) |
@@ -937,6 +938,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0002-add-two-numbers) |
 | [0010-regular-expression-matching](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0010-regular-expression-matching) |
 | [0050-powx-n](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0060-permutation-sequence) |
@@ -1181,6 +1183,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0002-add-two-numbers) |
 | [0092-reverse-linked-list-ii](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0092-reverse-linked-list-ii) |
 | [0206-reverse-linked-list](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0237-delete-node-in-a-linked-list) |
