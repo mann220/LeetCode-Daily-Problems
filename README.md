@@ -940,6 +940,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 | [0010-regular-expression-matching](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0010-regular-expression-matching) |
 | [0050-powx-n](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0060-permutation-sequence) |
+| [0206-reverse-linked-list](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0206-reverse-linked-list) |
 | [0486-predict-the-winner](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0486-predict-the-winner) |
 | [0779-k-th-symbol-in-grammar](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0779-k-th-symbol-in-grammar) |
 | [3483-unique-3-digit-even-numbers](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/3483-unique-3-digit-even-numbers) |
@@ -1181,6 +1182,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 |  |
 | ------- |
 | [0092-reverse-linked-list-ii](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0092-reverse-linked-list-ii) |
+| [0206-reverse-linked-list](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0237-delete-node-in-a-linked-list) |
 ## Cartesian Tree
 |  |
