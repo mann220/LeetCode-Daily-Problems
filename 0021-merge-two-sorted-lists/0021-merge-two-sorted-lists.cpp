@@ -17,17 +17,17 @@ public:
         ListNode* head=temp;
         while(temp1!=NULL && temp2!=NULL){
             if(temp1->val<=temp2->val){
-                temp->next=new ListNode(temp1->val);
+                temp->next=temp1;
                 temp1=temp1->next;
             }
             else{
-                temp->next=new ListNode(temp2->val);
+                temp->next=temp2;
                 temp2=temp2->next;
             }
             temp=temp->next;
         }
         while(temp1!=NULL){
-            temp->next=new ListNode(temp1->val);
+            temp->next=temp1;
             temp=temp->next;
             temp1=temp1->next;
         }
