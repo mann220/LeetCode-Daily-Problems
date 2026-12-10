@@ -42,13 +42,9 @@ public:
             }
             else{
                 v->next=a->next;
-                delete a;
                 break;
             }
-            delete a;
         }
-        ListNode* res=ans->next;
-        delete ans;
-        return res;
+        return ans->next;
     }
 };
