@@ -16,6 +16,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 | [0045-jump-game-ii](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0045-jump-game-ii) |
 | [0051-n-queens](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0055-jump-game) |
 | [0057-insert-interval](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0057-insert-interval) |
 | [0075-sort-colors](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0078-subsets) |
@@ -263,6 +264,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 |  |
 | ------- |
 | [0045-jump-game-ii](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0045-jump-game-ii) |
+| [0055-jump-game](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0134-gas-station) |
 | [0455-assign-cookies](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0455-assign-cookies) |
 | [0502-ipo](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0502-ipo) |
@@ -602,6 +604,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 | [0032-longest-valid-parentheses](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0032-longest-valid-parentheses) |
 | [0045-jump-game-ii](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0055-jump-game) |
 | [0085-maximal-rectangle](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0085-maximal-rectangle) |
 | [0115-distinct-subsequences](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0115-distinct-subsequences) |
 | [0119-pascals-triangle-ii](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0119-pascals-triangle-ii) |
