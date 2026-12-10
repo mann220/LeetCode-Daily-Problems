@@ -21,30 +21,35 @@ public:
         }
         return prev;
     }
+    ListNode* getKthNode(ListNode* temp,int k){
+        k-=1;
+        while(k>0 && temp!=NULL){
+            temp=temp->next;
+            k--;
+        }
+        return temp;
+    }
     ListNode* reverseKGroup(ListNode* head, int k) {
         ListNode* temp=head;
-        ListNode* ans=new ListNode(-1);
-        ListNode* v=ans;
+        ListNode* prevLast=NULL;
         while(temp!=NULL){
-            int cnt=0;
-            ListNode* temp2=new ListNode(-1);
-            ListNode* a=temp2;
-            while(temp!=NULL && cnt<k){
-                temp2->next=new ListNode(temp->val);
-                cnt++;
-                temp2=temp2->next;
-                temp=temp->next;
-            }
-            if(cnt==k){
-                ListNode* val=rev(a->next);
-                v->next=val;
-                v=a->next;
-            }
-            else{
-                v->next=a->next;
+            ListNode* kthNode=getKthNode(temp,k);
+            if(kthNode==NULL){
+                if(prevLast) prevLast->next=temp;
                 break;
             }
+            ListNode* nextNode=kthNode->next;
+            kthNode->next=NULL;
+            rev(temp);
+            if(temp==head){
+                head=kthNode;
+            }
+            else{
+                prevLast->next=kthNode;
+            }
+            prevLast=temp;
+            temp=nextNode;
         }
-        return ans->next;
+        return head;
     }
 };
