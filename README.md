@@ -26,6 +26,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 | [0119-pascals-triangle-ii](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0119-pascals-triangle-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0128-longest-consecutive-sequence) |
 | [0134-gas-station](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0134-gas-station) |
+| [0135-candy](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0135-candy) |
 | [0137-single-number-ii](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0139-word-break) |
 | [0162-find-peak-element](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0162-find-peak-element) |
@@ -266,6 +267,7 @@ I also want to thank [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 | [0045-jump-game-ii](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0134-gas-station) |
+| [0135-candy](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0135-candy) |
 | [0455-assign-cookies](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0455-assign-cookies) |
 | [0502-ipo](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0502-ipo) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/mann220/LeetCode-Daily-Problems/tree/master/0581-shortest-unsorted-continuous-subarray) |
